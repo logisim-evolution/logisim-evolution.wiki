@@ -1,4 +1,4 @@
-[Import the project in Eclipse]
+[Import the project in Eclipse](https://github.com/reds-heig/logisim-evolution/wiki/Import-the-project-in-Eclipse)
 
 [Logisim-evolution usage and FAQ](https://github.com/reds-heig/logisim-evolution/wiki/Logisim-evolution----usage-and-FAQ)
 
