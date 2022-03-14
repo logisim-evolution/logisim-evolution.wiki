@@ -42,14 +42,3 @@ Since the circuit could be used at multiple levels, it is necessary to access it
 - either moving to "Hierarchy simulation" (10.) and double-clicking on the desired circuit
 - or, from the main circuit, with the Poke tool (1.), double-clicking the lens of the subsequent sub-circuit, until the desired circuit is reached
 
-## Chronogram
-### When the chronogram starts, there are no signals
-To use the chronogram one must have a clock called 'clk' that is NOT connected, and one has to select the signals to show in the chronogram.
-If it's a sequential system, one has to add a second clock too. This clock has to be **at least** 4 times slower than 'clk'.
-
-## Port I/O
-### Use of portIO
-[[port_splitter.png]]
-
-The portIO components **need a single (and only one)** splitter. The direction of the splitter is important!!
-The IN part of the splitter (with the thick line) has to be connected to the portIO.
